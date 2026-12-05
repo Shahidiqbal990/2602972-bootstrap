@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Trail Explorers Club</title>
+  <!-- Bootstrap 5.3.9 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+</head>
+<body>
+  <!-- Hero banner -->
+  <header class="bg-success text-white text-center py-5">
+    <div class="container">
+      <img src="logo.png" width="80" height="80" class="mb-3" alt="Club logo">
+      <h1 class="display-4 fw-bold">Trail Explorers Club</h1>
+      <p class="lead">Hike, photograph and discover the hills together.</p>
+      <div class="d-grid d-sm-flex justify-content-sm-center gap-2">
+        <a href="#trips" class="btn btn-warning btn-lg">See Trips</a>
+        <a href="#join" class="btn btn-outline-light btn-lg">Join Us</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container my-5">
+    <!-- Three columns -->
+    <section class="row text-center g-4 mb-5">
+      <div class="col-md-4">
+        <span class="badge rounded-pill text-bg-primary fs-4 px-3">1</span>
+        <h2 class="h4 mt-2">Hike</h2>
+        <p class="text-body-secondary">Guided weekend walks for all fitness levels.</p>
+      </div>
+      <div class="col-md-4">
+        <span class="badge rounded-pill text-bg-success fs-4 px-3">2</span>
+        <h2 class="h4 mt-2">Capture</h2>
+        <p class="text-body-secondary">Learn to take better photos outdoors.</p>
+      </div>
+      <div class="col-md-4">
+        <span class="badge rounded-pill text-bg-danger fs-4 px-3">3</span>
+        <h2 class="h4 mt-2">Protect</h2>
+        <p class="text-body-secondary">Clean-up drives to keep the trails beautiful.</p>
+      </div>
+    </section>
+
+    <!-- Image beside text -->
+    <section class="row align-items-center g-4 mb-5">
+      <div class="col-md-5">
+        <img src="about.jpg" class="img-fluid rounded shadow d-block mx-auto" alt="Shahid Iqbal">
+      </div>
+      <div class="col-md-7">
+        <h2>Who are we?</h2>
+        <p>We are students who enjoy nature. Beginners and experienced hikers are all welcome.</p>
+        <ul class="list-unstyled">
+          <li class="mb-1"><span class="badge text-bg-success me-2">Free</span>Membership for students</li>
+          <li class="mb-1"><span class="badge text-bg-primary me-2">Safe</span>A leader on every trip</li>
+          <li><span class="badge text-bg-warning me-2">Fun</span>New friends and new places</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="mb-5">
+      <h2 class="text-center mb-3">Gallery</h2>
+      <div class="row row-cols-1 row-cols-sm-3 g-3">
+        <div class="col"><img src="photo1.jpg" class="img-fluid rounded shadow-sm" alt="Stream flowing past rocks in a forest"></div>
+        <div class="col"><img src="photo2.jpg" class="img-fluid rounded shadow-sm" alt="Person sitting on a large rock under trees"></div>
+        <div class="col"><img src="photo3.jpg" class="img-fluid rounded shadow-sm" alt="Green valley under a cloudy sky"></div>
+      </div>
+    </section>
+
+    <!-- Table -->
+    <section id="trips" class="mb-5">
+      <h2 class="mb-3">Upcoming Trips <span class="badge text-bg-secondary">Sample</span></h2>
+      <div class="table-responsive">
+        <table class="table table-striped table-hover table-bordered">
+          <caption>Example trip plan</caption>
+          <thead class="table-success">
+            <tr><th scope="col">Trip</th><th scope="col">Day</th><th scope="col">Level</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Margalla Trail 3</th><td>Saturday</td><td>Moderate</td></tr>
+            <tr><th scope="row">Margalla Trail 5</th><td>Sunday</td><td>Easy to moderate</td></tr>
+            <tr><th scope="row">Photo Walk</th><td>Friday</td><td>Easy</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Alert and join buttons -->
+    <section id="join" class="text-center">
+      <div class="alert alert-warning" role="alert">
+        <strong>Reminder:</strong> Bring water, comfortable shoes and a light jacket.
+      </div>
+      <h2>Ready to explore?</h2>
+      <a href="mailto:club@example.com" class="btn btn-success btn-lg">Register Now</a>
+      <a href="#trips" class="btn btn-outline-success btn-lg">View Trips</a>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white text-center py-3">
+    <p class="mb-0">&copy; 2026 Trail Explorers Club | Made by Shahid Iqbal (2602972)</p>
+  </footer>
+
+  <!-- Bootstrap 5.3.9 JavaScript (includes Popper) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+          integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+</body>
+</html>
